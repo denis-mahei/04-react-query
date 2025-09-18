@@ -8,6 +8,7 @@ import MovieGrid from '../MovieGrid/MovieGrid.tsx';
 import ErrorMessage from '../ErrorMessage/ErrorMessage.tsx';
 import MovieModal from '../MovieModal/MovieModal.tsx';
 import ReactPaginate from 'react-paginate';
+
 import css from './App.module.css';
 
 const App = () => {
